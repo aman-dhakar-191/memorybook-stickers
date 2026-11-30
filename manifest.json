@@ -5,11 +5,91 @@
       "id": "starter",
       "name": "Starter pack",
       "stickers": [
-        { "id": "plant", "label": "Potted plant", "w": 82, "h": 100, "file": "packs/starter/plant.svg" },
-        { "id": "suitcase", "label": "Suitcase", "w": 110, "h": 96, "file": "packs/starter/suitcase.svg" },
-        { "id": "dog", "label": "Dog", "w": 100, "h": 92, "file": "packs/starter/dog.svg" },
-        { "id": "tape-peach", "label": "Peach tape", "w": 170, "h": 40, "file": "packs/starter/tape-peach.svg" },
-        { "id": "label-cozy", "label": "Cozy days", "w": 210, "h": 70, "file": "packs/starter/label-cozy.svg" }
+        {"id": "plant", "label": "Potted plant", "w": 82, "h": 100, "file": "packs/starter/plant.svg"},
+        {"id": "suitcase", "label": "Suitcase", "w": 110, "h": 96, "file": "packs/starter/suitcase.svg"},
+        {"id": "dog", "label": "Dog", "w": 100, "h": 92, "file": "packs/starter/dog.svg"},
+        {"id": "tape-peach", "label": "Peach tape", "w": 170, "h": 40, "file": "packs/starter/tape-peach.svg"},
+        {"id": "label-cozy", "label": "Cozy days", "w": 210, "h": 70, "file": "packs/starter/label-cozy.svg"}
+      ]
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "stickers": [
+        {"id": "passport", "label": "Passport", "w": 77, "h": 100, "file": "packs/travel/passport.svg"},
+        {"id": "map", "label": "Map", "w": 100, "h": 80, "file": "packs/travel/map.svg"},
+        {"id": "compass", "label": "Compass", "w": 100, "h": 100, "file": "packs/travel/compass.svg"},
+        {"id": "hot-air-balloon", "label": "Hot air balloon", "w": 76, "h": 100, "file": "packs/travel/hot-air-balloon.svg"},
+        {"id": "train", "label": "Train", "w": 100, "h": 70, "file": "packs/travel/train.svg"},
+        {"id": "camper-van", "label": "Camper van", "w": 100, "h": 70, "file": "packs/travel/camper-van.svg"},
+        {"id": "postage-stamp", "label": "Postage stamp", "w": 84, "h": 100, "file": "packs/travel/postage-stamp.svg"},
+        {"id": "globe", "label": "Globe", "w": 83, "h": 100, "file": "packs/travel/globe.svg"},
+        {"id": "luggage-tag", "label": "Luggage tag", "w": 69, "h": 100, "file": "packs/travel/luggage-tag.svg"},
+        {"id": "label-wanderlust", "label": "Wanderlust", "w": 210, "h": 70, "file": "packs/travel/label-wanderlust.svg"}
+      ]
+    },
+    {
+      "id": "love",
+      "name": "Love",
+      "stickers": [
+        {"id": "rose", "label": "Rose", "w": 69, "h": 100, "file": "packs/love/rose.svg"},
+        {"id": "teddy-bear", "label": "Teddy bear", "w": 96, "h": 100, "file": "packs/love/teddy-bear.svg"},
+        {"id": "lips", "label": "Kiss", "w": 100, "h": 64, "file": "packs/love/lips.svg"},
+        {"id": "heart-lock", "label": "Heart lock", "w": 81, "h": 100, "file": "packs/love/heart-lock.svg"},
+        {"id": "heart-arrow", "label": "Heart and arrow", "w": 100, "h": 70, "file": "packs/love/heart-arrow.svg"},
+        {"id": "two-hearts", "label": "Two hearts", "w": 100, "h": 76, "file": "packs/love/two-hearts.svg"},
+        {"id": "heart-balloon", "label": "Heart balloon", "w": 65, "h": 100, "file": "packs/love/heart-balloon.svg"},
+        {"id": "love-note", "label": "Love note", "w": 100, "h": 84, "file": "packs/love/love-note.svg"},
+        {"id": "label-you-and-me", "label": "You and me", "w": 210, "h": 70, "file": "packs/love/label-you-and-me.svg"},
+        {"id": "label-my-person", "label": "My person", "w": 210, "h": 70, "file": "packs/love/label-my-person.svg"}
+      ]
+    },
+    {
+      "id": "celebrations",
+      "name": "Celebrations",
+      "stickers": [
+        {"id": "party-hat", "label": "Party hat", "w": 81, "h": 100, "file": "packs/celebrations/party-hat.svg"},
+        {"id": "confetti", "label": "Confetti", "w": 100, "h": 90, "file": "packs/celebrations/confetti.svg"},
+        {"id": "cupcake", "label": "Cupcake", "w": 81, "h": 100, "file": "packs/celebrations/cupcake.svg"},
+        {"id": "champagne", "label": "Bubbly", "w": 64, "h": 100, "file": "packs/celebrations/champagne.svg"},
+        {"id": "disco-ball", "label": "Disco ball", "w": 87, "h": 100, "file": "packs/celebrations/disco-ball.svg"},
+        {"id": "trophy", "label": "Trophy", "w": 92, "h": 100, "file": "packs/celebrations/trophy.svg"},
+        {"id": "party-popper", "label": "Party popper", "w": 100, "h": 100, "file": "packs/celebrations/party-popper.svg"},
+        {"id": "star-balloon", "label": "Star balloon", "w": 76, "h": 100, "file": "packs/celebrations/star-balloon.svg"},
+        {"id": "label-yay", "label": "Yay", "w": 210, "h": 70, "file": "packs/celebrations/label-yay.svg"},
+        {"id": "label-cheers-to-us", "label": "Cheers to us", "w": 210, "h": 70, "file": "packs/celebrations/label-cheers-to-us.svg"}
+      ]
+    },
+    {
+      "id": "food-and-cafe",
+      "name": "Food and cafe",
+      "stickers": [
+        {"id": "croissant", "label": "Croissant", "w": 100, "h": 63, "file": "packs/food-and-cafe/croissant.svg"},
+        {"id": "donut", "label": "Donut", "w": 100, "h": 100, "file": "packs/food-and-cafe/donut.svg"},
+        {"id": "pizza", "label": "Pizza slice", "w": 92, "h": 100, "file": "packs/food-and-cafe/pizza.svg"},
+        {"id": "boba", "label": "Boba tea", "w": 69, "h": 100, "file": "packs/food-and-cafe/boba.svg"},
+        {"id": "ramen", "label": "Ramen", "w": 100, "h": 82, "file": "packs/food-and-cafe/ramen.svg"},
+        {"id": "strawberry", "label": "Strawberry", "w": 84, "h": 100, "file": "packs/food-and-cafe/strawberry.svg"},
+        {"id": "cookie", "label": "Cookie", "w": 100, "h": 100, "file": "packs/food-and-cafe/cookie.svg"},
+        {"id": "teapot", "label": "Teapot", "w": 100, "h": 75, "file": "packs/food-and-cafe/teapot.svg"},
+        {"id": "avocado", "label": "Avocado", "w": 77, "h": 100, "file": "packs/food-and-cafe/avocado.svg"},
+        {"id": "label-brunch", "label": "Brunch date", "w": 210, "h": 70, "file": "packs/food-and-cafe/label-brunch.svg"}
+      ]
+    },
+    {
+      "id": "nature-and-seasons",
+      "name": "Nature and seasons",
+      "stickers": [
+        {"id": "mushroom", "label": "Mushroom", "w": 94, "h": 100, "file": "packs/nature-and-seasons/mushroom.svg"},
+        {"id": "cactus", "label": "Cactus", "w": 76, "h": 100, "file": "packs/nature-and-seasons/cactus.svg"},
+        {"id": "tulip", "label": "Tulip", "w": 64, "h": 100, "file": "packs/nature-and-seasons/tulip.svg"},
+        {"id": "maple-leaf", "label": "Autumn leaf", "w": 92, "h": 100, "file": "packs/nature-and-seasons/maple-leaf.svg"},
+        {"id": "pumpkin", "label": "Pumpkin", "w": 100, "h": 87, "file": "packs/nature-and-seasons/pumpkin.svg"},
+        {"id": "umbrella", "label": "Umbrella", "w": 100, "h": 100, "file": "packs/nature-and-seasons/umbrella.svg"},
+        {"id": "pine-tree", "label": "Pine tree", "w": 76, "h": 100, "file": "packs/nature-and-seasons/pine-tree.svg"},
+        {"id": "bee", "label": "Bee", "w": 100, "h": 84, "file": "packs/nature-and-seasons/bee.svg"},
+        {"id": "wave", "label": "Wave", "w": 100, "h": 63, "file": "packs/nature-and-seasons/wave.svg"},
+        {"id": "label-sunny-days", "label": "Sunny days", "w": 210, "h": 70, "file": "packs/nature-and-seasons/label-sunny-days.svg"}
       ]
     }
   ]

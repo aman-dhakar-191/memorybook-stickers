@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" width="100%" height="100%" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 8 H226 L238 40 L226 72 H14 L2 40 Z" fill="#F2C48D"/>
+  <path d="M20 15 H220 L229 40 L220 65 H20 L11 40 Z" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="120" y="50" text-anchor="middle" font-family="Pacifico" font-size="30" font-weight="400" fill="#3B2F2A" stroke="none">brunch date</text>
+</svg>
