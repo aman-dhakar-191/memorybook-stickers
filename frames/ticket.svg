@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="100%" height="100%" preserveAspectRatio="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M10 2 H290 A8 8 0 0 0 298 10 V316 A16 16 0 0 0 298 348 V390 A8 8 0 0 0 290 398 H10 A8 8 0 0 0 2 390 V348 A16 16 0 0 0 2 316 V10 A8 8 0 0 0 10 2 Z M26 26 H274 V312 H26 Z" fill="#E9C98B" fill-rule="evenodd" stroke="#C9A24A" stroke-width="2"/>
+<path d="M24 332 H276" stroke="#C9A24A" stroke-width="2.5" stroke-dasharray="2 8"/>
+<text x="150" y="379" text-anchor="middle" font-family="Special Elite" font-size="22" fill="#3B2F2A" letter-spacing="3">ADMIT ONE</text>
+<path d="M22 19 H278 A3 3 0 0 1 281 22 V316 A3 3 0 0 1 278 319 H22 A3 3 0 0 1 19 316 V22 A3 3 0 0 1 22 19 Z" fill="none" stroke="#fff" stroke-width="1.6" stroke-dasharray="4 4" opacity=".7"/>
+</svg>

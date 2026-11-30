@@ -1,0 +1,504 @@
+{
+  "version": 1,
+  "layouts": [
+    {
+      "id": "diagonal-trio",
+      "label": "Diagonal",
+      "slots": [
+        {
+          "x": 18,
+          "y": 20,
+          "w": 230,
+          "h": 180,
+          "r": -4,
+          "frame": "polaroid"
+        },
+        {
+          "x": 118,
+          "y": 205,
+          "w": 230,
+          "h": 180,
+          "r": 3,
+          "frame": "polaroid"
+        },
+        {
+          "x": 212,
+          "y": 392,
+          "w": 230,
+          "h": 180,
+          "r": -2,
+          "frame": "polaroid"
+        }
+      ]
+    },
+    {
+      "id": "centre-corners",
+      "label": "Centre and corners",
+      "slots": [
+        {
+          "x": 10,
+          "y": 10,
+          "w": 140,
+          "h": 140
+        },
+        {
+          "x": 310,
+          "y": 10,
+          "w": 140,
+          "h": 140
+        },
+        {
+          "x": 10,
+          "y": 440,
+          "w": 140,
+          "h": 140
+        },
+        {
+          "x": 310,
+          "y": 440,
+          "w": 140,
+          "h": 140
+        },
+        {
+          "x": 85,
+          "y": 120,
+          "w": 290,
+          "h": 350,
+          "frame": "gilded"
+        }
+      ]
+    },
+    {
+      "id": "ticket-journal",
+      "label": "Ticket journal",
+      "slots": [
+        {
+          "x": 30,
+          "y": 26,
+          "w": 260,
+          "h": 340,
+          "r": -3,
+          "frame": "ticket"
+        },
+        {
+          "kind": "text",
+          "x": 292,
+          "y": 70,
+          "w": 150,
+          "h": 220,
+          "font": "Caveat",
+          "size": 26,
+          "align": "left"
+        },
+        {
+          "x": 220,
+          "y": 380,
+          "w": 220,
+          "h": 200,
+          "r": 4,
+          "frame": "stitched"
+        }
+      ]
+    },
+    {
+      "id": "postcards",
+      "label": "Postcards",
+      "slots": [
+        {
+          "x": 24,
+          "y": 30,
+          "w": 300,
+          "h": 230,
+          "r": -5,
+          "frame": "airmail"
+        },
+        {
+          "x": 140,
+          "y": 290,
+          "w": 300,
+          "h": 230,
+          "r": 4,
+          "frame": "airmail"
+        },
+        {
+          "kind": "text",
+          "x": 30,
+          "y": 536,
+          "w": 260,
+          "h": 50,
+          "font": "Dancing Script",
+          "size": 30,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "id": "slide-row",
+      "label": "Slide row",
+      "slots": [
+        {
+          "x": 20,
+          "y": 20,
+          "w": 420,
+          "h": 300
+        },
+        {
+          "x": 18,
+          "y": 340,
+          "w": 134,
+          "h": 176,
+          "frame": "slide-mount"
+        },
+        {
+          "x": 163,
+          "y": 340,
+          "w": 134,
+          "h": 176,
+          "frame": "slide-mount"
+        },
+        {
+          "x": 308,
+          "y": 340,
+          "w": 134,
+          "h": 176,
+          "frame": "slide-mount"
+        },
+        {
+          "kind": "text",
+          "x": 20,
+          "y": 530,
+          "w": 420,
+          "h": 50,
+          "font": "Special Elite",
+          "size": 20,
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "id": "scallop-hero",
+      "label": "Scalloped hero",
+      "slots": [
+        {
+          "kind": "text",
+          "x": 30,
+          "y": 18,
+          "w": 400,
+          "h": 64,
+          "font": "Pacifico",
+          "size": 34,
+          "align": "center"
+        },
+        {
+          "x": 55,
+          "y": 92,
+          "w": 350,
+          "h": 486,
+          "frame": "scalloped"
+        }
+      ]
+    },
+    {
+      "id": "doily-trio",
+      "label": "Doily trio",
+      "slots": [
+        {
+          "x": 14,
+          "y": 30,
+          "w": 220,
+          "h": 220,
+          "r": -6,
+          "frame": "doily"
+        },
+        {
+          "x": 226,
+          "y": 170,
+          "w": 220,
+          "h": 220,
+          "r": 5,
+          "frame": "doily"
+        },
+        {
+          "x": 40,
+          "y": 350,
+          "w": 220,
+          "h": 220,
+          "r": 3,
+          "frame": "doily"
+        },
+        {
+          "kind": "text",
+          "x": 270,
+          "y": 420,
+          "w": 170,
+          "h": 120,
+          "font": "Caveat",
+          "size": 26,
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "id": "l-shape",
+      "label": "L shape",
+      "slots": [
+        {
+          "x": 10,
+          "y": 10,
+          "w": 290,
+          "h": 380
+        },
+        {
+          "x": 310,
+          "y": 10,
+          "w": 140,
+          "h": 185
+        },
+        {
+          "x": 310,
+          "y": 205,
+          "w": 140,
+          "h": 185
+        },
+        {
+          "x": 10,
+          "y": 400,
+          "w": 440,
+          "h": 180
+        }
+      ]
+    },
+    {
+      "id": "tall-strips",
+      "label": "Tall strips",
+      "slots": [
+        {
+          "x": 10,
+          "y": 10,
+          "w": 102,
+          "h": 580
+        },
+        {
+          "x": 122,
+          "y": 10,
+          "w": 102,
+          "h": 580
+        },
+        {
+          "x": 234,
+          "y": 10,
+          "w": 102,
+          "h": 580
+        },
+        {
+          "x": 346,
+          "y": 10,
+          "w": 104,
+          "h": 580
+        }
+      ]
+    },
+    {
+      "id": "panoramas",
+      "label": "Panoramas",
+      "slots": [
+        {
+          "x": 10,
+          "y": 10,
+          "w": 440,
+          "h": 184
+        },
+        {
+          "x": 10,
+          "y": 204,
+          "w": 440,
+          "h": 184
+        },
+        {
+          "x": 10,
+          "y": 398,
+          "w": 440,
+          "h": 184
+        }
+      ]
+    },
+    {
+      "id": "stitched-grid",
+      "label": "Stitched grid",
+      "slots": [
+        {
+          "x": 14,
+          "y": 14,
+          "w": 210,
+          "h": 276,
+          "frame": "stitched"
+        },
+        {
+          "x": 236,
+          "y": 14,
+          "w": 210,
+          "h": 276,
+          "frame": "stitched"
+        },
+        {
+          "x": 14,
+          "y": 304,
+          "w": 210,
+          "h": 276,
+          "frame": "stitched"
+        },
+        {
+          "x": 236,
+          "y": 304,
+          "w": 210,
+          "h": 276,
+          "frame": "stitched"
+        }
+      ]
+    },
+    {
+      "id": "clipped-notes",
+      "label": "Clipped notes",
+      "slots": [
+        {
+          "x": 24,
+          "y": 24,
+          "w": 230,
+          "h": 300,
+          "r": -3,
+          "frame": "paperclip"
+        },
+        {
+          "x": 214,
+          "y": 160,
+          "w": 220,
+          "h": 290,
+          "r": 4,
+          "frame": "paperclip"
+        },
+        {
+          "kind": "text",
+          "x": 30,
+          "y": 360,
+          "w": 180,
+          "h": 140,
+          "font": "Caveat",
+          "size": 28,
+          "align": "left",
+          "r": -3
+        },
+        {
+          "x": 250,
+          "y": 470,
+          "w": 180,
+          "h": 110,
+          "r": -2,
+          "frame": "kraft-torn"
+        }
+      ]
+    },
+    {
+      "id": "instant-four",
+      "label": "Instant four",
+      "slots": [
+        {
+          "x": 20,
+          "y": 18,
+          "w": 200,
+          "h": 266,
+          "r": -5,
+          "frame": "instant-mini"
+        },
+        {
+          "x": 240,
+          "y": 30,
+          "w": 200,
+          "h": 266,
+          "r": 4,
+          "frame": "instant-mini"
+        },
+        {
+          "x": 28,
+          "y": 306,
+          "w": 200,
+          "h": 266,
+          "r": 3,
+          "frame": "instant-mini"
+        },
+        {
+          "x": 236,
+          "y": 318,
+          "w": 200,
+          "h": 266,
+          "r": -4,
+          "frame": "instant-mini"
+        }
+      ]
+    },
+    {
+      "id": "gilded-portrait",
+      "label": "Gilded portrait",
+      "slots": [
+        {
+          "x": 70,
+          "y": 30,
+          "w": 320,
+          "h": 440,
+          "frame": "gilded"
+        },
+        {
+          "kind": "text",
+          "x": 40,
+          "y": 486,
+          "w": 380,
+          "h": 60,
+          "font": "Playfair Display",
+          "size": 32,
+          "align": "center"
+        },
+        {
+          "kind": "text",
+          "x": 40,
+          "y": 540,
+          "w": 380,
+          "h": 40,
+          "font": "Caveat",
+          "size": 22,
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "id": "kraft-pair",
+      "label": "Kraft pair",
+      "slots": [
+        {
+          "x": 16,
+          "y": 40,
+          "w": 232,
+          "h": 310,
+          "r": -4,
+          "frame": "kraft-torn"
+        },
+        {
+          "x": 212,
+          "y": 250,
+          "w": 232,
+          "h": 310,
+          "r": 5,
+          "frame": "kraft-torn"
+        },
+        {
+          "kind": "text",
+          "x": 30,
+          "y": 380,
+          "w": 170,
+          "h": 110,
+          "font": "Amatic SC",
+          "size": 30,
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}
