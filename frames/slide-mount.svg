@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="100%" height="100%" preserveAspectRatio="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M24 2 H276 A22 22 0 0 1 298 24 V376 A22 22 0 0 1 276 398 H24 A22 22 0 0 1 2 376 V24 A22 22 0 0 1 24 2 Z M62 52 H238 A14 14 0 0 1 252 66 V314 A14 14 0 0 1 238 328 H62 A14 14 0 0 1 48 314 V66 A14 14 0 0 1 62 52 Z" fill="#F3EDE3" fill-rule="evenodd" stroke="#D2B48C" stroke-width="2.5"/>
+<path d="M60 46 H240 A18 18 0 0 1 258 64 V316 A18 18 0 0 1 240 334 H60 A18 18 0 0 1 42 316 V64 A18 18 0 0 1 60 46 Z" fill="none" stroke="#E7DCCB" stroke-width="2"/>
+<text x="150" y="366" text-anchor="middle" font-family="Special Elite" font-size="20" fill="#3B2F2A" opacity=".75">MEMORIES</text>
+<path d="M150 18 l-7 12 h14 Z" fill="#C8553D" opacity=".8"/>
+</svg>
