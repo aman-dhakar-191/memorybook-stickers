@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "starter",
+      "name": "Starter pack",
+      "stickers": [
+        { "id": "plant", "label": "Potted plant", "w": 82, "h": 100, "file": "packs/starter/plant.svg" },
+        { "id": "suitcase", "label": "Suitcase", "w": 110, "h": 96, "file": "packs/starter/suitcase.svg" },
+        { "id": "dog", "label": "Dog", "w": 100, "h": 92, "file": "packs/starter/dog.svg" },
+        { "id": "tape-peach", "label": "Peach tape", "w": 170, "h": 40, "file": "packs/starter/tape-peach.svg" },
+        { "id": "label-cozy", "label": "Cozy days", "w": 210, "h": 70, "file": "packs/starter/label-cozy.svg" }
+      ]
+    }
+  ]
+}
