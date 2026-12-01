@@ -73,20 +73,18 @@ The fonts are Caveat, Pacifico, Dancing Script, Amatic SC, Special Elite, Playfa
 
 ## How a sticker is added to the app
 
-Add an entry to `STICKER_DEFS` in `src/lib/stickers.jsx`, written in JSX with camelCase attributes (`strokeWidth`, `strokeLinejoin`). `ink` is a constant equal to `#3B2F2A`.
+Stickers live in this repo, not in the app's code, so adding one needs no site build.
 
-```jsx
-{
-  id: 'cherries', label: 'Cherries', w: 84, h: 90,
-  render: () => (
-    <svg viewBox="0 0 84 90" width="100%" height="100%" strokeLinecap="round" strokeLinejoin="round">
-      ...
-    </svg>
-  ),
-},
-```
+1. Save the SVG as its own file in its pack's folder, for example `packs/starter/dog.svg`.
+2. Add a line for it to that pack in `manifest.json`, with `w` and `h` (32 to 240) in the same ratio as the viewBox:
 
-A sticker with editable words adds `editable: true` and `defaultText: () => 'Note'`, and reads the words from `el?.text` in `render: el => (...)`.
+   ```json
+   { "id": "dog", "label": "Dog", "w": 100, "h": 92, "file": "packs/starter/dog.svg" }
+   ```
+
+3. Merge it to `main`. The sticker shows in the picker within about 15 minutes.
+
+[README.md](README.md) has the rules the site checks, and how to add a pack, a frame or a layout.
 
 ## Examples
 
@@ -148,4 +146,4 @@ A pattern `id` must be unique per sticker, for example `p-<sticker id>`.
 > - For highlights, use a small white curved line at 70% opacity on the upper left. Faces have ink dot eyes with a white catch-light and pink cheeks at 60% opacity.
 > - Word stickers use the 240×80 tag shape `M14 8 H226 L238 40 L226 72 H14 L2 40 Z`, with a dashed white inner line and one display font: Caveat, Pacifico, Dancing Script, Amatic SC, Special Elite or Playfair Display.
 > - For each sticker, give a kebab-case `id`, a sentence-case `label`, a default on-page size `w`×`h` in px (40 to 240, same ratio as the viewBox) and the SVG.
-> - Also give each one as a JSX entry for `STICKER_DEFS`, with camelCase attributes and `ink` for `#3B2F2A`.
+> - Also give each one as a `manifest.json` line: `{ "id": …, "label": …, "w": …, "h": …, "file": "packs/<pack>/<id>.svg" }`.
